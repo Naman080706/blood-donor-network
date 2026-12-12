@@ -56,7 +56,7 @@ A process model describes what activities a team carries out to build software, 
 
 | Member | Roles held (nominal) |
 | --- | --- |
-| Member 1 (anonymous) | Product owner, Architect, Quality lead, Scrum master and repository owner |
+| Naman Jain | Product owner, Architect, Quality lead, Scrum master and repository owner |
 
 *Table: Member and roles*
 
