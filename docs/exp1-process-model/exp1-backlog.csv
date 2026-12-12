@@ -1,0 +1,13 @@
+ID,Title,Priority,Area,Status
+US01,"As a donor, I want to register with my blood group and consent, so that I can be contacted.",Must,Account,Backlog
+US02,"As a donor, I want to set my availability, so that I am alerted only when I can help.",Must,Account,Backlog
+US03,"As a blood bank, I want to verify donors, so that records are trustworthy.",Must,Trust,Backlog
+US04,"As a blood bank, I want to approve hospital accounts, so that false requests are blocked.",Must,Trust,Backlog
+US05,"As a hospital, I want to raise an urgent request, so that suitable donors are alerted.",Must,Requests,Backlog
+US06,"As a hospital, I want to have donors matched by blood group and distance, so that the nearest suitable people are contacted first.",Must,Matching,Backlog
+US07,"As a donor, I want to accept or decline a request, so that the hospital knows my answer.",Must,Requests,Backlog
+US08,"As a hospital, I want to track responses, so that I know how many donors are coming.",Should,Requests,Backlog
+US09,"As a hospital, I want to see SMS delivery status, so that I can act when alerts fail.",Should,Alerts,Backlog
+US10,"As a hospital, I want to close a fulfilled request, so that donors stop being alerted.",Should,Requests,Backlog
+US11,"As a blood bank, I want to record donations and update stock, so that availability is accurate.",Should,Stock,Backlog
+US12,"As a donor, I want to view my donation history, so that I can track my donations.",Could,Account,Backlog
