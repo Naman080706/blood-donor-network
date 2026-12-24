@@ -8,5 +8,5 @@
 | schedule-data.csv | Task list with O, M, P, Te, dates, critical path and slack |
 | gantt-chart (.pdf, .svg, .png), network-diagram (.svg, .png), resource-histogram (.svg, .png) | Charts drawn from the same task data |
 | exp2-projectlibre-import.xml | Optional: the plan as an import file for ProjectLibre |
-| exp2-wbs-report (.md) | Lab record |
+| exp2-wbs-report (.md, .pdf) | Lab record |
 | source/ | Scripts, data and Graphviz source that regenerate everything (see source/README.md) |

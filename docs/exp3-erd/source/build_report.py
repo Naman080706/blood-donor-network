@@ -194,7 +194,7 @@ P('Repository: ______________________________')
 P('Folder: <b>docs/exp3-erd/</b> · Tag: <b>exp3-final</b>')
 # ------------------------------------------------------------------ 10
 H1('10. AI-use declaration')
-P('Claude (AI assistant) was used to draft this report.')
+P('Claude (AI assistant) was used to support in procedure.')
 # ------------------------------------------------------------------ Appendix
 add('page',)
 H1('Appendix A: Viva answers')
