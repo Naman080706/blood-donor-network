@@ -231,7 +231,7 @@ Tag: exp1-final
 
 ## 10. AI-use declaration
 
-**Assistant:** Claude.
+Claude (AI assistant) helped in procedure and report drafting.
 
 **Prompts:**
 
