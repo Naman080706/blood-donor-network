@@ -369,7 +369,7 @@ Folder: **docs/exp3-erd/** · Tag: **exp3-final**
 
 ## 10. AI-use declaration
 
-Claude (AI assistant) was used to draft this report.
+Claude (AI assistant) was used to support in procedure.
 
 ## Appendix A: Viva answers
 
