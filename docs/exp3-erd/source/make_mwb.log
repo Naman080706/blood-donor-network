@@ -1,0 +1,17 @@
+parse -> 0
+diagram -> 0
+diagrams: 1
+figures: 9 connections: 10
+  blood_bank at 650,143 size 162 x 219
+  hospital at 650,951 size 184 x 381
+  donor at 246,143 size 174 x 462
+  donor_phone at 448,143 size 138 x 111
+  blood_request at 650,547 size 145 x 273
+  request_match at 448,345 size 170 x 246
+  sms_alert at 44,345 size 169 x 219
+  donation at 246,749 size 142 x 216
+  blood_stock at 246,1153 size 164 x 165
+tables 9, fks 10, triggers 2
+docPath set: /home/claude/out/exp3/docs/exp3-erd/blood_donor_network.mwb
+save -> 0
+exists False
