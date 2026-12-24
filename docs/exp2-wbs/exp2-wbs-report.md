@@ -20,6 +20,7 @@ To decompose the Blood Donor Network project into a work breakdown structure in 
 | draw.io | WBS trees | draw.io web (app.diagrams.net) |
 | LibreOffice Calc or Excel | COCOMO and PERT sheet | Microsoft Excel (Microsoft 365) |
 | LibreOffice Writer, MS Word or Google Docs | Report | Microsoft Word (Microsoft 365) |
+| ProjectLibre | Project plan (.pod files) | 1.9.8 |
 | Git and GitHub | Repository | Git 2.47.1.windows.2 |
 
 *Table: Tools*
@@ -41,14 +42,14 @@ The same work can be grouped in four ways. A **product** view follows the parts 
 5. Estimated size in KLOC and applied basic COCOMO.
 6. Gave O, M and P for every package and calculated Te and σ in a spreadsheet.
 7. Linked the tasks with finish-to-start dependencies, added milestones, and worked out the critical path and a one-person levelled schedule.
-8. Drew the Gantt chart, network diagram and resource histogram from the same task data, and prepared an import file for ProjectLibre.
+8. Drew the Gantt chart, network diagram and resource histogram from the same task data, and prepared a ProjectLibre plan (two .pod files).
 
 **Deviations from the lab sheet:**
 
 - The project is done by one student, so the role view and the resource assignment use one person who holds every role.
 - The geographic view assumes one person working from two places (Vellore and Chennai) plus the cloud. This split is an assumption, not a real team.
 - Sprint review milestones are fixed to every Friday of the one-week sprints. Five extra module-complete milestones are tied to task completion.
-- ProjectLibre was not used. The Gantt chart, network diagram, resource histogram and levelled schedule were produced by script from the same task data, so no .pod file exists. An import file for ProjectLibre is included for anyone who wants to open the plan there.
+- The charts in this report were drawn by script, not in ProjectLibre. The same tasks were then imported into ProjectLibre 1.9.8 and saved as two .pod files: the critical path plan and the one-person schedule. They have no module headings, because headings made it drop a link.
 - Durations assume one person working 8 productive hours a day, Monday to Friday, with no holidays, starting Monday 21 December 2026. At 4 hours a day the schedule would take about twice as long.
 
 ## 6. Outputs
@@ -258,7 +259,7 @@ The 25 tasks are linked with finish-to-start dependencies, five module-complete 
 
 **What the resource check shows:** if every task starts as early as its dependencies allow, up to six tasks overlap, which is 600% of one person. After levelling, one task runs at a time. The cost of levelling is time: the project takes **141 working days (about 28 weeks)** for one person, finishing on **05 Jul 2027**, against 96 days along the critical path. Sprint planning and board upkeep is entered as one task at the start for simplicity, although in practice it recurs every sprint. The critical path is therefore a lower bound; with one person the real duration is the sum of all task times.
 
-**Baseline:** the schedule in the task list above is the baseline. A ProjectLibre import file (exp2-projectlibre-import.xml) with the same tasks, links, milestones and one resource is included in the repository folder.
+**Baseline:** the schedule in the task list above is the baseline, saved as exp2-one-person-schedule.pod. The 96-day critical path is in exp2-critical-path.pod, with sprint reviews up to 30 April 2027 only. Both have the same tasks, links and resource.
 
 ## 7. Consistency check against earlier experiments
 
@@ -285,7 +286,7 @@ The 25 tasks are linked with finish-to-start dependencies, five module-complete 
 | Scope matches Experiment 1 | No testing laboratory, patient record or payment packages |
 | Roles match Experiment 1 | Product owner, Architect, Quality lead, Scrum master are kept; Developer and DevOps are added as the lab sheet lists them |
 | Sprint length | One-week sprints are kept; a sprint review milestone falls on every Friday |
-| Tool plan | Experiment 1 listed ProjectLibre; charts were made by script instead (see deviations). draw.io and a spreadsheet were used as planned |
+| Tool plan | Experiment 1 listed ProjectLibre; the plan is in two .pod files, charts are by script (see deviations). draw.io and a spreadsheet were used as planned |
 | Same package IDs in all views | Yes, checked by script |
 | COCOMO and PERT agree | 6.7 against 7.6 person-months |
 
