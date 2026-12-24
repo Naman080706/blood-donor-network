@@ -1,0 +1,8 @@
+open -> 0
+schemata: ['blood_donor_network']
+tables: 9  columns: 65
+foreign keys: 10  triggers: 2
+diagram: Blood Donor Network - EER figures=9 connections=10 notation=crowsfoot
+request_match unique idx: ['uq_match_request_donor']
+checks sample: donor
+DONE

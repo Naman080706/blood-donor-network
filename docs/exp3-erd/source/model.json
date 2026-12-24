@@ -1,0 +1,586 @@
+{
+ "tables": {
+  "blood_bank": [
+   {
+    "name": "blood_bank_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "name",
+    "type": "varchar(100)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "license_no",
+    "type": "varchar(30)",
+    "null": false,
+    "key": "UNI",
+    "fk": false
+   },
+   {
+    "name": "city",
+    "type": "varchar(60)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "phone",
+    "type": "varchar(20)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "email",
+    "type": "varchar(100)",
+    "null": false,
+    "key": "UNI",
+    "fk": false
+   }
+  ],
+  "blood_request": [
+   {
+    "name": "request_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "hospital_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "blood_group",
+    "type": "enum('A+','A-','B+','B-','AB+','AB-','O+','O-')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "units_needed",
+    "type": "tinyint unsigned",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "urgency",
+    "type": "enum('CRITICAL','URGENT','PLANNED')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "status",
+    "type": "enum('OPEN','CLOSED','CANCELLED')",
+    "null": false,
+    "key": "MUL",
+    "fk": false
+   },
+   {
+    "name": "created_at",
+    "type": "datetime",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "closed_at",
+    "type": "datetime",
+    "null": true,
+    "key": "",
+    "fk": false
+   }
+  ],
+  "blood_stock": [
+   {
+    "name": "blood_bank_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": true
+   },
+   {
+    "name": "blood_group",
+    "type": "enum('A+','A-','B+','B-','AB+','AB-','O+','O-')",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "units_available",
+    "type": "int unsigned",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "last_updated",
+    "type": "timestamp",
+    "null": false,
+    "key": "",
+    "fk": false
+   }
+  ],
+  "donation": [
+   {
+    "name": "donation_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "donor_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "blood_bank_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "donated_on",
+    "type": "date",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "volume_ml",
+    "type": "smallint unsigned",
+    "null": false,
+    "key": "",
+    "fk": false
+   }
+  ],
+  "donor": [
+   {
+    "name": "donor_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "full_name",
+    "type": "varchar(100)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "date_of_birth",
+    "type": "date",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "gender",
+    "type": "enum('F','M','O')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "email",
+    "type": "varchar(100)",
+    "null": false,
+    "key": "UNI",
+    "fk": false
+   },
+   {
+    "name": "blood_group",
+    "type": "enum('A+','A-','B+','B-','AB+','AB-','O+','O-')",
+    "null": false,
+    "key": "MUL",
+    "fk": false
+   },
+   {
+    "name": "city",
+    "type": "varchar(60)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "latitude",
+    "type": "decimal(9,6)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "longitude",
+    "type": "decimal(9,6)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "consent_given",
+    "type": "tinyint(1)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "consent_at",
+    "type": "datetime",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "is_available",
+    "type": "tinyint(1)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "verification_status",
+    "type": "enum('PENDING','VERIFIED','REJECTED')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "verified_by",
+    "type": "int unsigned",
+    "null": true,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "verified_at",
+    "type": "datetime",
+    "null": true,
+    "key": "",
+    "fk": false
+   }
+  ],
+  "donor_phone": [
+   {
+    "name": "donor_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": true
+   },
+   {
+    "name": "phone",
+    "type": "varchar(20)",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   }
+  ],
+  "hospital": [
+   {
+    "name": "hospital_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "name",
+    "type": "varchar(120)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "registration_no",
+    "type": "varchar(30)",
+    "null": false,
+    "key": "UNI",
+    "fk": false
+   },
+   {
+    "name": "street",
+    "type": "varchar(120)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "city",
+    "type": "varchar(60)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "pincode",
+    "type": "char(6)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "latitude",
+    "type": "decimal(9,6)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "longitude",
+    "type": "decimal(9,6)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "phone",
+    "type": "varchar(20)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "approval_status",
+    "type": "enum('PENDING','APPROVED','REJECTED')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "approved_by",
+    "type": "int unsigned",
+    "null": true,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "approved_at",
+    "type": "datetime",
+    "null": true,
+    "key": "",
+    "fk": false
+   }
+  ],
+  "request_match": [
+   {
+    "name": "match_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "request_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "donor_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "MUL",
+    "fk": true
+   },
+   {
+    "name": "distance_km",
+    "type": "decimal(6,2)",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "matched_at",
+    "type": "datetime",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "response",
+    "type": "enum('PENDING','ACCEPTED','DECLINED')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "responded_at",
+    "type": "datetime",
+    "null": true,
+    "key": "",
+    "fk": false
+   }
+  ],
+  "sms_alert": [
+   {
+    "name": "match_id",
+    "type": "int unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": true
+   },
+   {
+    "name": "attempt_no",
+    "type": "tinyint unsigned",
+    "null": false,
+    "key": "PRI",
+    "fk": false
+   },
+   {
+    "name": "status",
+    "type": "enum('QUEUED','SENT','DELIVERED','FAILED')",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "sent_at",
+    "type": "datetime",
+    "null": false,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "delivered_at",
+    "type": "datetime",
+    "null": true,
+    "key": "",
+    "fk": false
+   },
+   {
+    "name": "provider_ref",
+    "type": "varchar(40)",
+    "null": true,
+    "key": "",
+    "fk": false
+   }
+  ]
+ },
+ "fks": [
+  {
+   "table": "blood_request",
+   "col": "hospital_id",
+   "ref": "hospital",
+   "refcol": "hospital_id",
+   "name": "fk_request_hospital",
+   "on_delete": "RESTRICT"
+  },
+  {
+   "table": "blood_stock",
+   "col": "blood_bank_id",
+   "ref": "blood_bank",
+   "refcol": "blood_bank_id",
+   "name": "fk_stock_bank",
+   "on_delete": "CASCADE"
+  },
+  {
+   "table": "donation",
+   "col": "blood_bank_id",
+   "ref": "blood_bank",
+   "refcol": "blood_bank_id",
+   "name": "fk_donation_bank",
+   "on_delete": "RESTRICT"
+  },
+  {
+   "table": "donation",
+   "col": "donor_id",
+   "ref": "donor",
+   "refcol": "donor_id",
+   "name": "fk_donation_donor",
+   "on_delete": "RESTRICT"
+  },
+  {
+   "table": "donor",
+   "col": "verified_by",
+   "ref": "blood_bank",
+   "refcol": "blood_bank_id",
+   "name": "fk_donor_verified_by",
+   "on_delete": "RESTRICT"
+  },
+  {
+   "table": "donor_phone",
+   "col": "donor_id",
+   "ref": "donor",
+   "refcol": "donor_id",
+   "name": "fk_donor_phone_donor",
+   "on_delete": "CASCADE"
+  },
+  {
+   "table": "hospital",
+   "col": "approved_by",
+   "ref": "blood_bank",
+   "refcol": "blood_bank_id",
+   "name": "fk_hospital_approved_by",
+   "on_delete": "RESTRICT"
+  },
+  {
+   "table": "request_match",
+   "col": "donor_id",
+   "ref": "donor",
+   "refcol": "donor_id",
+   "name": "fk_match_donor",
+   "on_delete": "CASCADE"
+  },
+  {
+   "table": "request_match",
+   "col": "request_id",
+   "ref": "blood_request",
+   "refcol": "request_id",
+   "name": "fk_match_request",
+   "on_delete": "CASCADE"
+  },
+  {
+   "table": "sms_alert",
+   "col": "match_id",
+   "ref": "request_match",
+   "refcol": "match_id",
+   "name": "fk_sms_match",
+   "on_delete": "CASCADE"
+  }
+ ],
+ "unique": [
+  [
+   "blood_bank",
+   "uq_blood_bank_email",
+   "email"
+  ],
+  [
+   "blood_bank",
+   "uq_blood_bank_license",
+   "license_no"
+  ],
+  [
+   "donor",
+   "uq_donor_email",
+   "email"
+  ],
+  [
+   "hospital",
+   "uq_hospital_registration",
+   "registration_no"
+  ],
+  [
+   "request_match",
+   "uq_match_request_donor",
+   "request_id,donor_id"
+  ]
+ ]
+}

@@ -1,0 +1,18 @@
+BLOOD_BANK     -> blood_bank     conceptual attrs  6 | columns  6 | FK columns 0 | columns with no conceptual attribute: none
+HOSPITAL       -> hospital       conceptual attrs 11 | columns 12 | FK columns 1 | columns with no conceptual attribute: none
+DONOR          -> donor          conceptual attrs 15 | columns 15 | FK columns 1 | columns with no conceptual attribute: none
+BLOOD_REQUEST  -> blood_request  conceptual attrs  7 | columns  8 | FK columns 1 | columns with no conceptual attribute: none
+MATCH          -> request_match  conceptual attrs  5 | columns  7 | FK columns 2 | columns with no conceptual attribute: none
+SMS_ALERT      -> sms_alert      conceptual attrs  5 | columns  6 | FK columns 1 | columns with no conceptual attribute: none
+DONATION       -> donation       conceptual attrs  3 | columns  5 | FK columns 2 | columns with no conceptual attribute: none
+BLOOD_STOCK    -> blood_stock    conceptual attrs  3 | columns  4 | FK columns 1 | columns with no conceptual attribute: none
+Derived/multivalued/composite handled by design: DONOR.age (derived, not stored), DONOR.phone (multivalued -> donor_phone),
+  HOSPITAL.address (composite -> street, city, pincode), location (-> latitude, longitude).
+Foreign keys in database: 10 ; relationships in Chen ERD that need one: 9 (APPROVES, VERIFIES, RAISES, HOLDS, RECORDS, MAKES, SENT_FOR, MATCH x2) + donor_phone
+Total participation (double line) <-> NOT NULL foreign key / identifying key:
+  RAISES    blood_request.hospital_id    NOT NULL = True
+  HOLDS     blood_stock.blood_bank_id  NOT NULL = True
+  RECORDS   donation.blood_bank_id  NOT NULL = True
+  MAKES     donation.donor_id       NOT NULL = True
+  SENT_FOR  sms_alert.match_id       NOT NULL = True
+RESULT: CONSISTENT

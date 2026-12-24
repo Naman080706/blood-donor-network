@@ -1,0 +1,28 @@
++------------+-----------------------------+-------------+----------+--------------+-------------+----------+
+| request_id | hospital                    | blood_group | urgency  | donor        | distance_km | response |
++------------+-----------------------------+-------------+----------+--------------+-------------+----------+
+|          1 | Greenfield General Hospital | A+          | CRITICAL | Aarav Mehta  |        0.78 | ACCEPTED |
+|          1 | Greenfield General Hospital | A+          | CRITICAL | Vikram Singh |        1.24 | DECLINED |
+|          1 | Greenfield General Hospital | A+          | CRITICAL | Sneha Reddy  |        2.24 | PENDING  |
+|          2 | Riverside Medical Centre    | O-          | URGENT   | Diya Nair    |        3.30 | PENDING  |
++------------+-----------------------------+-------------+----------+--------------+-------------+----------+
++------------+------------------------------+-------------+--------------+----------+--------------+
+| request_id | hospital                     | blood_group | units_needed | accepted | still_needed |
++------------+------------------------------+-------------+--------------+----------+--------------+
+|          1 | Greenfield General Hospital  | A+          |            2 |        1 |            1 |
+|          2 | Riverside Medical Centre     | O-          |            1 |        0 |            1 |
+|          5 | Lakeview Children's Hospital | B+          |            1 |        0 |            1 |
++------------+------------------------------+-------------+--------------+----------+--------------+
++-------------------------------+-------------+-----------------+
+| blood_bank                    | blood_group | units_available |
++-------------------------------+-------------+-----------------+
+| Vellore Central Blood Bank    | A+          |              14 |
+| Vellore Central Blood Bank    | B+          |               6 |
+| Vellore Central Blood Bank    | O-          |               5 |
+| Katpadi Regional Blood Centre | A+          |               4 |
+| Katpadi Regional Blood Centre | B+          |              11 |
+| Chennai Lifeline Blood Bank   | B+          |               5 |
+| Chennai Lifeline Blood Bank   | O-          |               3 |
+| Bengaluru Red Cross Unit      | O+          |              20 |
+| Tirupati Community Blood Bank | AB+         |               7 |
++-------------------------------+-------------+-----------------+

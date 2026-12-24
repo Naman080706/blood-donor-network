@@ -1,0 +1,42 @@
++-----------------------------------------------+
+| test                                          |
++-----------------------------------------------+
+| T1 duplicate match (same donor, same request) |
++-----------------------------------------------+
+ERROR 1062 (23000) at line 4: Duplicate entry '1-1' for key 'request_match.uq_match_request_donor'
++--------------------------------------------+
+| test                                       |
++--------------------------------------------+
+| T2 donation 69 days after the previous one |
++--------------------------------------------+
+ERROR 1644 (45000) at line 6: Donor donated less than 90 days ago
++-------------------------------------+
+| test                                |
++-------------------------------------+
+| T3 donor registered without consent |
++-------------------------------------+
+ERROR 3819 (HY000) at line 8: Check constraint 'ck_donor_consent' is violated.
++-----------------------------------------------+
+| test                                          |
++-----------------------------------------------+
+| T4 request for a hospital that does not exist |
++-----------------------------------------------+
+ERROR 1452 (23000) at line 11: Cannot add or update a child row: a foreign key constraint fails (`blood_donor_network`.`blood_request`, CONSTRAINT `fk_request_hospital` FOREIGN KEY (`hospital_id`) REFERENCES `hospital` (`hospital_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
++----------------------------------------------------------+
+| test                                                     |
++----------------------------------------------------------+
+| T5 hospital marked APPROVED with no approving blood bank |
++----------------------------------------------------------+
+ERROR 3819 (HY000) at line 13: Check constraint 'ck_hospital_approval' is violated.
++-------------------------------------------+
+| test                                      |
++-------------------------------------------+
+| T6 open request carrying a closed_at time |
++-------------------------------------------+
+ERROR 3819 (HY000) at line 15: Check constraint 'ck_request_closed' is violated.
++-----------------------+
+| test                  |
++-----------------------+
+| T7 fourth SMS attempt |
++-----------------------+
+ERROR 3819 (HY000) at line 17: Check constraint 'ck_sms_attempt' is violated.
