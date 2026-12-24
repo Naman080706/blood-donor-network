@@ -305,7 +305,7 @@ Folder: docs/exp2-wbs/ · Tag: exp2-final
 
 ## 10. AI-use declaration
 
-Claude (AI assistant) was used to draft this report.
+Claude (AI assistant) helped in procedure and report drafting.
 
 ## Appendix A: Formulas used
 
