@@ -232,14 +232,3 @@ Tag: exp1-final
 ## 10. AI-use declaration
 
 Claude (AI assistant) helped in procedure and report drafting.
-
-**Prompts:**
-
-1. "choose any1 of the most interesting topic from these and create a report after reading the whole pdf"
-2. "i am solo on this one and create whatever is required in this pdf and give me a pdf report in the required format as listed in the given pdf"
-
-**AI-generated:** project choice, description, theory, ratings, weights, scores, justification, tailoring, risks, backlog, figures and spreadsheet.
-
-**What I accepted:** ____________________________________________
-
-**What I corrected, and why:** _______________________________
