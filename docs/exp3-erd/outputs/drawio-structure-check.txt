@@ -1,0 +1,2 @@
+conceptual-erd-chen.drawio: 99 vertices, 71 edges, OK
+logical-erd-crowsfoot.drawio: 76 vertices, 10 edges, OK

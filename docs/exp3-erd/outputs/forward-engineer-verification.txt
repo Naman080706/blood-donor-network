@@ -1,0 +1,12 @@
+Forward Engineer test (MySQL Workbench 8.0.46 -> MySQL Server 8.0.46)
+1. Dropped database blood_donor_network on the test server.
+2. Workbench: Database > Forward Engineer, model blood_donor_network.mwb, objects: 9 tables + 2 triggers.
+   Wizard result: "Forward Engineer Finished Successfully" (script saved as forward-engineered-by-workbench.sql).
+3. Found: the generated schema has 0 CHECK constraints (Workbench 8.0 models none). Original has 10.
+4. Ran sql/05_add_check_constraints_after_forward_engineer.sql -> 10 CHECK constraints.
+5. Compared information_schema of the result with a fresh build of sql/01_schema.sql:
+   109 metadata rows (columns, types, nullability, keys, defaults, foreign keys with ON UPDATE/DELETE,
+   indexes, CHECK clauses, triggers incl. bodies) -> 0 differences.
+6. Loaded sql/02_sample_data.sql: row counts identical to outputs/row-counts.txt.
+7. sql/03_queries.sql output identical to outputs/query-results.txt.
+8. sql/04_rule_tests.sql output identical to outputs/rule-tests.txt (all 7 violations rejected).

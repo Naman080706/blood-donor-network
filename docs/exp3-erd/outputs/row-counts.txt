@@ -1,0 +1,9 @@
+blood_bank|5
+hospital|5
+donor|8
+donor_phone|9
+blood_request|5
+request_match|7
+sms_alert|8
+donation|7
+blood_stock|9
