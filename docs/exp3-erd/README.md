@@ -1,7 +1,7 @@
 # Experiment 3 - ER modelling (Blood Donor Network)
 Naman Jain, 24BKT0140 - BCSE301P Software Engineering Lab
 
-- `exp3-erd-report.pdf / .docx / .md` - report in the 10-point record format
+- `exp3-erd-report.pdf / .md` - report in the 10-point record format
 - `conceptual-erd-chen.*`, `logical-erd-crowsfoot.*` - diagrams (.drawio editable in draw.io)
 - `sql/`, `blood_donor_network_full.sql` - schema, sample data, queries, rule tests (tested on MySQL 8.0.46)
 - `outputs/` - recorded results from the MySQL run
